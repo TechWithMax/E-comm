@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    [x-cloak] {
+        display: none !important;
+    }
+
+    body {
+        text-rendering: optimizeLegibility;
+    }
+}
+
+@layer components {
+    .admin-card {
+        @apply rounded-2xl border border-black/5 bg-white;
+    }
+}
